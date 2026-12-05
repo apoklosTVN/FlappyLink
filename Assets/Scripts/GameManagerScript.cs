@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public class GameManagerScript : MonoBehaviour
 {
     [SerializeField] private GameObject gameOverUI;
+      public static int score = 0;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
